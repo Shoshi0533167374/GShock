@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BLL
 {
-    internal class PressEvent
+    public class PressEvent
     {
         public string Description { get; set; } = string.Empty;
         public event EventHandler? Action ;

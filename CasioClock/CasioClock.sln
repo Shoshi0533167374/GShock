@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.6.33815.320
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CasioClock", "CasioClock\CasioClock.csproj", "{7A41FBE7-4C55-4462-B49F-946436406EA9}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UI", "CasioClock\UI.csproj", "{7A41FBE7-4C55-4462-B49F-946436406EA9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{66D2C721-CE62-4812-843E-EA83611A2211}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BLL", "BLL\BLL.csproj", "{66D2C721-CE62-4812-843E-EA83611A2211}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{A24F676A-79ED-411F-AE3B-1D0E50F55C9A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Common", "Common\Common.csproj", "{A24F676A-79ED-411F-AE3B-1D0E50F55C9A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

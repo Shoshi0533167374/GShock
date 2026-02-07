@@ -9,6 +9,6 @@ namespace Common.Enums
     public enum Press
     {
         SHORT_PRESS,
-        SLONG_PRESS,
+        LONG_PRESS,
     }
 }

@@ -10,7 +10,14 @@ namespace BLL
 {
     public class Button
     {
-        Dictionary<Press,PressEvent> Actions = new Dictionary<Press,PressEvent>();
+        public String Name { get; set; } = string.Empty;
+        public Dictionary<Press,PressEvent> Actions { get; set; } 
+
+        public Button(string name, Dictionary<Press, PressEvent> actions)
+        {
+            Name = name;
+            Actions = actions;   
+        }
     }
         
 }
